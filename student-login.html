@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Login | ABC International School</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<nav class="topbar">
+  <div class="brand">ABC International School</div>
+  <div class="system-name">Student Portal</div>
+</nav>
+
+<!-- LOGIN SECTION -->
+<section class="login-section">
+
+  <div class="login-card">
+
+    <h2>Student Login</h2>
+    <p class="login-info">
+      Sign in using your student credentials to access your academic information.
+    </p>
+
+    <div class="form-group">
+      <label>Email Address</label>
+      <input id="email" type="email" placeholder="student@school.com">
+    </div>
+
+    <div class="form-group">
+      <label>Password</label>
+      <input id="password" type="password" placeholder="••••••••">
+    </div>
+
+    <button onclick="studentLogin()">Sign In</button>
+
+    <div class="back-link">
+      <a href="index.html">← Back to Home</a>
+    </div>
+
+  </div>
+
+</section>
+
+<script src="js/config.js"></script>
+<script src="js/auth.service.js"></script>
+<script>
+  function studentLogin() {
+    login(email.value, password.value, "STUDENT", "student-dashboard.html");
+  }
+</script>
+
+</body>
+</html>

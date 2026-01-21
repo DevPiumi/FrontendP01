@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard | ABC International School</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<!-- AUTH GUARD -->
+<script src="js/guard.js"></script>
+<script>
+  requireAuth("STUDENT");
+</script>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      ABC School
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#" class="active">Dashboard</a>
+      <a href="#" onclick="loadProfile()">My Profile</a>
+      <a href="#">My Courses</a>
+      <a href="#">Results</a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- HEADER -->
+    <header class="content-header">
+      <h1>Student Dashboard</h1>
+      <span class="subtitle">Welcome to your academic portal</span>
+    </header>
+
+    <!-- SUMMARY CARDS -->
+    <section class="stats">
+      <div class="stat-card">
+        <h3>Enrolled Courses</h3>
+        <p>—</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Completed Credits</h3>
+        <p>—</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Status</h3>
+        <p>Active</p>
+      </div>
+    </section>
+
+    <!-- CONTENT AREA -->
+    <section class="content-section">
+      <h2>My Profile</h2>
+      <div id="profileContent">
+        <p class="placeholder">
+          Select “My Profile” from the menu to view your details
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/auth.service.js"></script>
+<script src="js/student.service.js"></script>
+
+</body>
+</html>

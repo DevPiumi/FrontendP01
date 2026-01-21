@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard | ABC International School</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<!-- AUTH GUARD -->
+<script src="js/guard.js"></script>
+<script>
+  requireAuth("ADMIN");
+</script>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      ABC School
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#" class="active">Dashboard</a>
+      <a href="#" onclick="loadStudents()">Students</a>
+      <a href="#">Courses</a>
+      <a href="#">Reports</a>
+      <a href="#">Settings</a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- TOP BAR -->
+    <header class="content-header">
+      <h1>Admin Dashboard</h1>
+      <span class="subtitle">School Administration Overview</span>
+    </header>
+
+    <!-- SUMMARY CARDS -->
+    <section class="stats">
+      <div class="stat-card">
+        <h3>Total Students</h3>
+        <p id="studentCount">—</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Courses</h3>
+        <p>—</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Active Users</h3>
+        <p>—</p>
+      </div>
+    </section>
+
+    <!-- DATA SECTION -->
+    <section class="content-section">
+      <h2>Student List</h2>
+      <div id="content" class="table-container">
+        <p class="placeholder">Select “Students” to load data</p>
+      </div>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/auth.service.js"></script>
+<script src="js/admin.service.js"></script>
+
+</body>
+</html>
